@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Common Thread — a community clothing swap + repair collective near George Mason." />
-  <title>Common Thread | Swap + Repair Collective</title>
+  <meta name="description" content="Common Thread — a community clothing swap and repair collective near George Mason." />
+  <title>Common Thread | Swap + Repair</title>
+
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
 </head>
@@ -12,73 +13,69 @@
 <body data-theme="light">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="app-header">
-    <div class="container header-inner">
-      <div class="brand">
-        <span class="brand-mark" aria-hidden="true">CT</span>
-        <div class="brand-text">
-          <p class="brand-name">Common Thread</p>
-          <p class="brand-tagline">swap • repair • community</p>
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <div class="brand" aria-label="Common Thread">
+        <div class="brand__mark" aria-hidden="true">CT</div>
+        <div class="brand__text">
+          <p class="brand__name">Common Thread</p>
+          <p class="brand__tagline">community • swap • repair</p>
         </div>
       </div>
 
-      <button id="themeToggle" class="icon-btn" type="button" aria-pressed="false">
-        <span class="icon" aria-hidden="true">🌙</span>
-        <span class="icon-btn-text">Theme</span>
+      <button id="themeToggle" class="btn btn--chip" type="button" aria-pressed="false">
+        <span class="btn__icon" aria-hidden="true">🌙</span>
+        <span class="btn__label">Theme</span>
       </button>
     </div>
 
-    <nav class="app-nav container" aria-label="Primary">
-      <a class="nav-link" href="#home">Home</a>
-      <a class="nav-link" href="#events">Events</a>
-      <a class="nav-link" href="#how">How It Works</a>
-      <a class="nav-link" href="#faq">FAQ</a>
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="nav__link" href="#home">Home</a>
+      <a class="nav__link" href="#events">Events</a>
+      <a class="nav__link" href="#how">How it works</a>
+      <a class="nav__link" href="#faq">FAQ</a>
     </nav>
   </header>
 
   <main id="main">
-    <!-- HOME -->
+    <!-- HOME / LANDING -->
     <section id="home" class="section">
       <div class="container stack-lg">
-        <div class="hero card">
-          <div class="hero-top">
-            <p class="pill">Near George Mason • Students + Staff + Neighbors</p>
-          </div>
-
-          <h1 class="hero-title">Keep clothes in circulation — not in landfills.</h1>
-          <p class="hero-subtitle">
-            Common Thread is a grassroots clothing swap + repair collective focused on sustainability,
-            accessibility, and community care. Come swap something you’re done with, fix what you love,
-            and meet people who get it.
+        <div class="card hero">
+          <p class="pill">Near George Mason • Students + Staff + Neighbors</p>
+          <h1 class="hero__title">Sustainable clothing, shared together.</h1>
+          <p class="hero__text">
+            Common Thread is a grassroots clothing swap and repair collective. We help our community
+            reduce waste, save money, and keep favorite pieces in rotation — with a friendly, welcoming vibe.
           </p>
 
-          <div class="hero-actions">
-            <a class="btn primary" href="#events">See Events</a>
-            <a class="btn" href="#how">How It Works</a>
+          <div class="row">
+            <a class="btn btn--primary" href="#events">See events</a>
+            <a class="btn" href="#how">How it works</a>
           </div>
 
-          <div class="hero-values">
-            <div class="value">
-              <p class="value-title">Sustainability</p>
-              <p class="muted">Reduce waste through swapping & repairing.</p>
+          <div class="grid-3">
+            <div class="mini">
+              <p class="mini__title">Sustainability</p>
+              <p class="muted">Swap + repair to reduce clothing waste.</p>
             </div>
-            <div class="value">
-              <p class="value-title">Mutual Support</p>
-              <p class="muted">No judgment, no pressure — we help each other.</p>
+            <div class="mini">
+              <p class="mini__title">Community care</p>
+              <p class="muted">No judgment. Everyone is welcome.</p>
             </div>
-            <div class="value">
-              <p class="value-title">Access</p>
-              <p class="muted">Clear rules, welcome vibes, and inclusive spaces.</p>
+            <div class="mini">
+              <p class="mini__title">Accessibility</p>
+              <p class="muted">Clear rules + inclusive spaces.</p>
             </div>
           </div>
         </div>
 
-        <div class="card callout">
-          <h2 class="section-title">Quick info</h2>
-          <ul class="bullets">
-            <li><strong>Bring:</strong> clean items you’d actually give a friend.</li>
-            <li><strong>Repair:</strong> small mends encouraged — we’ll have basic tools.</li>
-            <li><strong>Accessibility:</strong> fragrance-light zone + seating available when possible.</li>
+        <div class="card pad">
+          <h2 class="h2">Quick info</h2>
+          <ul class="list">
+            <li><strong>Bring:</strong> clean items you’d give a friend (0–10 items is perfect).</li>
+            <li><strong>Repair:</strong> small fixes encouraged — we’ll have basic tools when possible.</li>
+            <li><strong>Respect:</strong> kindness first, no body talk, ask before photos.</li>
           </ul>
         </div>
       </div>
@@ -87,47 +84,43 @@
     <!-- EVENTS -->
     <section id="events" class="section">
       <div class="container stack-md">
-        <div class="section-head">
-          <h2 class="section-title">Events</h2>
+        <header class="section__head">
+          <h2 class="h2">Events</h2>
           <p class="muted">Find the next swap or repair event that fits your schedule.</p>
-        </div>
+        </header>
 
-        <!-- Tabs: required interactive element -->
+        <!-- MAIN INTERACTIVE ELEMENT: Tabs + Filter -->
         <div class="tabs" role="tablist" aria-label="Events tabs">
           <button class="tab" type="button" role="tab" aria-selected="true" data-tab="upcoming">Upcoming</button>
           <button class="tab" type="button" role="tab" aria-selected="false" data-tab="past">Past</button>
         </div>
 
-        <!-- Filter: optional extra interaction -->
-        <div class="filter-row card">
-          <label class="filter-label" for="typeFilter">Filter</label>
+        <div class="card pad filter">
+          <label class="filter__label" for="typeFilter">Filter</label>
           <select id="typeFilter" class="select">
             <option value="all">All events</option>
             <option value="swap">Swap</option>
             <option value="repair">Repair</option>
           </select>
-          <p class="muted small" id="resultsCount" aria-live="polite"></p>
+          <p id="resultsCount" class="muted small" aria-live="polite"></p>
         </div>
 
-        <div id="eventsList" class="cards stack-sm" aria-label="Event list">
-          <!-- JS renders event cards here -->
+        <div id="eventsList" class="stack-sm" aria-label="Event list">
+          <!-- JS inserts event cards here -->
         </div>
       </div>
     </section>
 
     <!-- EVENT DETAIL -->
-    <section id="event-detail" class="section" aria-labelledby="eventDetailTitle">
+    <section id="detail" class="section" aria-labelledby="detailTitle">
       <div class="container stack-md">
-        <div class="section-head">
-          <h2 class="section-title" id="eventDetailTitle">Event Details</h2>
-          <p class="muted">Tap an event from the list to view details here.</p>
-        </div>
+        <header class="section__head">
+          <h2 class="h2" id="detailTitle">Event detail</h2>
+          <p class="muted">Tap “View details” on an event to see full info here.</p>
+        </header>
 
-        <article id="eventDetailCard" class="card pad stack-md">
-          <div class="empty-state">
-            <p class="empty-title">No event selected yet</p>
-            <p class="muted">Go to <a class="link" href="#events">Events</a> and tap a card.</p>
-          </div>
+        <article id="detailCard" class="card pad stack-md">
+          <p class="muted">No event selected yet. Go to <a class="link" href="#events">Events</a> and tap a card.</p>
         </article>
       </div>
     </section>
@@ -135,40 +128,25 @@
     <!-- HOW IT WORKS -->
     <section id="how" class="section">
       <div class="container stack-md">
-        <div class="section-head">
-          <h2 class="section-title">How It Works</h2>
-          <p class="muted">Friendly, simple steps — you don’t need to be an expert.</p>
-        </div>
+        <header class="section__head">
+          <h2 class="h2">How it works</h2>
+          <p class="muted">Simple steps for first-timers (and repeat folks).</p>
+        </header>
 
-        <ol class="steps card pad">
-          <li>
-            <strong>Bring 0–10 clean items</strong>
-            <p class="muted">Clothes should be in good condition (no stains, strong odors, or damage).</p>
-          </li>
-          <li>
-            <strong>Check in + get a swap limit</strong>
-            <p class="muted">We keep it fair so everyone finds something.</p>
-          </li>
-          <li>
-            <strong>Browse and swap</strong>
-            <p class="muted">Take what you love. If you didn’t bring items, you can still participate — just ask.</p>
-          </li>
-          <li>
-            <strong>Repair station (optional)</strong>
-            <p class="muted">Quick mends: buttons, small tears, hemming advice. We’ll guide you.</p>
-          </li>
-          <li>
-            <strong>Pack out + keep it moving</strong>
-            <p class="muted">Leftovers are donated when possible. Nothing goes to waste if we can help it.</p>
-          </li>
+        <ol class="card pad steps">
+          <li><strong>Bring items (optional).</strong> Clean, wearable clothing is best.</li>
+          <li><strong>Check in.</strong> We set a fair swap limit so everyone finds something.</li>
+          <li><strong>Swap & browse.</strong> Take what you’ll actually wear.</li>
+          <li><strong>Repair station (optional).</strong> Quick mends like buttons and small tears.</li>
+          <li><strong>Pack out.</strong> Leftovers are donated when possible.</li>
         </ol>
 
         <div class="card pad">
-          <h3 class="subhead">Community rules</h3>
-          <ul class="bullets">
-            <li>Be kind. No body talk, no shaming, no gatekeeping.</li>
-            <li>Ask before photographing anyone or their items.</li>
-            <li>Respect accessibility needs and fragrance-light areas.</li>
+          <h3 class="h3">Community rules</h3>
+          <ul class="list">
+            <li>Be kind — no shaming, no pressure.</li>
+            <li>Ask before photographing people or their items.</li>
+            <li>Respect accessibility needs and shared space.</li>
           </ul>
         </div>
       </div>
@@ -177,47 +155,37 @@
     <!-- FAQ -->
     <section id="faq" class="section">
       <div class="container stack-md">
-        <div class="section-head">
-          <h2 class="section-title">FAQ</h2>
-          <p class="muted">Quick answers for first-timers and regulars.</p>
-        </div>
+        <header class="section__head">
+          <h2 class="h2">FAQ</h2>
+          <p class="muted">Quick answers.</p>
+        </header>
 
-        <!-- Expand/collapse interaction (extra) -->
-        <div class="stack-sm">
-          <details class="faq card pad">
-            <summary>Do I have to bring clothes to participate?</summary>
-            <p class="muted">Not always. We want this to be welcoming — bring what you can, when you can.</p>
-          </details>
+        <details class="card pad faq">
+          <summary>Do I have to bring clothes to participate?</summary>
+          <p class="muted">Not always — we want it welcoming. Bring what you can, when you can.</p>
+        </details>
 
-          <details class="faq card pad">
-            <summary>What kinds of items can I bring?</summary>
-            <p class="muted">Clean, wearable clothes. Small accessories are usually okay. We’ll list special rules per event.</p>
-          </details>
+        <details class="card pad faq">
+          <summary>What items are allowed?</summary>
+          <p class="muted">Clean, wearable clothes. Specific rules may vary by event.</p>
+        </details>
 
-          <details class="faq card pad">
-            <summary>Is this free?</summary>
-            <p class="muted">Yes. Donations are optional and help cover repair supplies.</p>
-          </details>
+        <details class="card pad faq">
+          <summary>Is it free?</summary>
+          <p class="muted">Yes. Optional donations help cover supplies.</p>
+        </details>
 
-          <details class="faq card pad">
-            <summary>How do repairs work?</summary>
-            <p class="muted">Think “quick fixes.” We’ll have basic tools and guidance. Big repairs may be scheduled later.</p>
-          </details>
-        </div>
-
-        <footer class="card pad fineprint">
-          <p class="muted small">
-            Accessibility note: we aim for clear signage, seating, and scent-aware areas when possible.
-            If you need an accommodation, message us before the event.
-          </p>
-        </footer>
+        <details class="card pad faq">
+          <summary>How do repairs work?</summary>
+          <p class="muted">Quick fixes only — we’ll guide you with basic tools when available.</p>
+        </details>
       </div>
     </section>
   </main>
 
-  <footer class="app-footer">
-    <div class="container footer-inner">
-      <p class="muted small">© <span id="year"></span> Common Thread Collective</p>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="muted small">© <span id="year"></span> Common Thread</p>
       <a class="link" href="#top">Back to top ↑</a>
     </div>
   </footer>
